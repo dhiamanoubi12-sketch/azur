@@ -518,7 +518,7 @@
   <section class="variants">
     <p class="variant-label"><span class="flame">🔥</span> Offre Spéciale</p>
     <div class="variant-list" id="variantList">
-      <button class="variant selected" type="button" data-price="18" data-old="23" data-name="1 Support">
+      <a class="variant selected" href="https://wa.link/80to8n" target="_blank" rel="noopener" data-price="18" data-old="23" data-name="1 Support" data-link="https://wa.link/80to8n">
         <span class="thumb t1" aria-hidden="true"></span>
         <span class="meta">
           <span class="v-name">1 Support</span>
@@ -526,8 +526,8 @@
         </span>
         <span class="v-price"><small>23 DT</small>18 DT</span>
         <span class="radio" aria-hidden="true"></span>
-      </button>
-      <button class="variant" type="button" data-price="36" data-old="" data-name="2 Supports">
+      </a>
+      <a class="variant" href="https://wa.link/c0ya62" target="_blank" rel="noopener" data-price="36" data-old="" data-name="2 Supports" data-link="https://wa.link/c0ya62">
         <span class="thumb t2" aria-hidden="true"></span>
         <span class="meta">
           <span class="v-name">2 Supports</span>
@@ -535,14 +535,14 @@
         </span>
         <span class="v-price" id="price2">36 DT</span>
         <span class="radio" aria-hidden="true"></span>
-      </button>
+      </a>
     </div>
   </section>
 
   <!-- 8. Add to cart -->
   <section class="buy">
     <div class="delivery">🚚 Livraison GRATUITE si vous achetez 2 · partout en Tunisie 🇹🇳</div>
-    <a class="cta" id="addToCart" href="https://wa.link/svb6u8" target="_blank" rel="noopener">Ajouter au Panier — 18 DT</a>
+    <a class="cta" id="addToCart" href="https://wa.link/80to8n" target="_blank" rel="noopener">Ajouter au Panier — 18 DT</a>
   </section>
 
   <!-- 9. Trust -->
@@ -575,6 +575,7 @@
     } else {
       oldEl.style.display = 'none';
     }
+    cta.href = el.dataset.link;
     cta.textContent = 'Ajouter au Panier — ' + el.dataset.price + ' DT';
   }
 
